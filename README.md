@@ -1,1 +1,1 @@
-_Profile picture by Marshal Hedin from San Diego, CC BY-SA 2.0 <https://creativecommons.org/licenses/by-sa/2.0>, via Wikimedia Commons._
+Profile picture is adaptation of image taken by _Marshal Hedin from San Diego, CC BY-SA 2.0 <https://creativecommons.org/licenses/by-sa/2.0>, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg)._
